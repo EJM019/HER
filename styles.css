@@ -1,0 +1,42 @@
+body {
+            background: #e64392; /* Valentine pink */
+            text-align: center;
+            font-family: Arial, sans-serif;
+            padding: 50px;
+        }
+        h1 {
+            color: #0d0818;
+        }
+        #yesButton {
+            background: #db0058;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 20px;
+            cursor: pointer;
+            position: absolute; /* Makes it movable */
+        }
+        #noButton {
+            background: #db0058;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 20px;
+            cursor: pointer;
+            position: absolute;
+             /* Allow JS to set left/top */
+        }
+        #memory {
+    font-size: 20px;
+    color: #ff4d94;
+    margin-top: 20px;
+    display: none; /* Hidden until "Yes" is clicked */
+    line-height: 1.6;
+    font-family: 'Dancing Script', cursive; /* Romantic font */
+    background: rgba(255, 255, 255, 0.8); /* Soft white background */
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
